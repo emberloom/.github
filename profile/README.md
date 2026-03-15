@@ -15,7 +15,6 @@ with audit trails, policy-as-code, and codebase memory.
 
 **[Cartograph](https://github.com/emberloom/cartograph)** — Codebase world model that maps, understands, and predicts complex software systems.
 
-## Links
+## License
 
-- Website: [emberloom.org](https://emberloom.org)
-- License: MIT (Sparks) / Apache 2.0 (Cartograph)
+MIT (Sparks) / Apache 2.0 (Cartograph)
