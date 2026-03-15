@@ -1,8 +1,32 @@
-# Emberloom
+<div align="center">
+
+```
+                    ╱╲
+                   ╱  ╲
+                  ╱ ·  ╲
+                 ╱  ··  ╲
+                ╱  ·██·  ╲
+               ╱  ·████·  ╲
+              ╱  ··████··  ╲
+             ╱  ·████████·  ╲
+            ╱   ··██████··   ╲
+           ╱   ···████···     ╲
+          ╱    ····██····      ╲
+         ╱──────────────────────╲
+        ╱  ═══╦═══╦═══╦═══╦═══  ╲
+       ╱   ═══╩═══╩═══╩═══╩═══   ╲
+      ╱    ═══╦═══╦═══╦═══╦═══    ╲
+     ╱─────────────────────────────╲
+
+        E M B E R L O O M
+```
 
 **Autonomous coding agents that earn trust.**
 
-Open-source Rust infrastructure for self-hosted AI engineers — with audit trails, policy-as-code, and codebase memory.
+Open-source Rust infrastructure for self-hosted AI engineers —<br>
+with audit trails, policy-as-code, and codebase memory.
+
+</div>
 
 ## Projects
 
