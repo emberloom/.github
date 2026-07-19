@@ -2,10 +2,10 @@
 
 # Emberloom
 
-**The control plane for everything your business depends on—but does not control.**
+**Observability for the outside world.**
 
-Making changes across vendors, APIs, models, policies, and platforms visible,<br>
-provable, and actionable before they become risk.
+Emberloom watches the vendors, APIs, models, policies, and platforms your<br>
+business relies on, then tells you what changed, why it matters, and what to do next.
 
 </div>
 
