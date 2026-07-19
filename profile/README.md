@@ -2,10 +2,10 @@
 
 # Emberloom
 
-**Autonomous coding agents that earn trust.**
+**The control plane for everything your business depends on—but does not control.**
 
-Private Rust infrastructure for self-hosted AI engineers —<br>
-with audit trails, policy-as-code, and codebase memory.
+Making changes across vendors, APIs, models, policies, and platforms visible,<br>
+provable, and actionable before they become risk.
 
 </div>
 
